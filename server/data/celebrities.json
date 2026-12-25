@@ -1,0 +1,2085 @@
+[
+  {
+    "id": "erling-haaland",
+    "wikidataId": "Q28967995",
+    "name": "Erling Haaland",
+    "category": "football",
+    "birthplace": {
+      "city": "Leeds",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "lat": 53.7975,
+      "lng": -1.5491
+    },
+    "birthYear": 2000,
+    "difficultyTier": 1,
+    "surprise": true,
+    "funFact": {
+      "tr": "Norveçli yıldız, babası Alf-Inge Haaland'ın Leeds United'da oynadığı dönemde İngiltere'nin Leeds kentinde doğdu.",
+      "en": "The Norwegian striker was born in Leeds, England, while his father Alf-Inge Haaland played for Leeds United."
+    },
+    "image": {
+      "portraitPath": "/portraits/erling-haaland.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Erling_Braut_Haaland_Norway.jpg/500px-Erling_Braut_Haaland_Norway.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Erling_Braut_Haaland_Norway.jpg",
+      "author": "Jahrenvisuals",
+      "license": "CC BY 4.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "NO"
+    ]
+  },
+  {
+    "id": "hakan-calhanoglu",
+    "wikidataId": "Q763465",
+    "name": "Hakan Çalhanoğlu",
+    "category": "football",
+    "birthplace": {
+      "city": "Mannheim",
+      "country": "Germany",
+      "countryCode": "DE",
+      "lat": 49.4875,
+      "lng": 8.466
+    },
+    "birthYear": 1994,
+    "difficultyTier": 1,
+    "surprise": true,
+    "funFact": {
+      "tr": "Türkiye Milli Takımı kaptanı Almanya'nın Mannheim şehrinde doğdu ve futbol altyapısını orada aldı.",
+      "en": "Turkey's national team captain was born and raised in Mannheim, Germany."
+    },
+    "image": {
+      "portraitPath": "/portraits/hakan-calhanoglu.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/AUT_vs._TUR_2016-03-29_%28342%29.jpg/500px-AUT_vs._TUR_2016-03-29_%28342%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AUT_vs._TUR_2016-03-29_(342).jpg",
+      "author": "Steindy ( talk ) 10:15, 11 April 2016 (UTC)",
+      "license": "CC BY-SA 3.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "tags": [
+      "superlig",
+      "tr"
+    ],
+    "nations": [
+      "TR",
+      "DE"
+    ]
+  },
+  {
+    "id": "kenan-yildiz",
+    "wikidataId": "Q113184832",
+    "name": "Kenan Yıldız",
+    "category": "football",
+    "birthplace": {
+      "city": "Regensburg",
+      "country": "Germany",
+      "countryCode": "DE",
+      "lat": 49.0134,
+      "lng": 12.1016
+    },
+    "birthYear": 2005,
+    "difficultyTier": 2,
+    "surprise": true,
+    "funFact": {
+      "tr": "Juventus ve Türkiye'nin genç yıldızı Almanya'nın Bavyera eyaletindeki Regensburg kentinde doğdu.",
+      "en": "The Juventus and Turkey forward was born in Regensburg, Bavaria, Germany."
+    },
+    "image": {
+      "portraitPath": "/portraits/kenan-yildiz.jpg",
+      "remoteFallbackUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Kenan_Y%C4%B1ld%C4%B1z_in_the_international_match_%28March_2025%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kenan_Y%C4%B1ld%C4%B1z_in_the_international_match_(March_2025)_(cropped).jpg",
+      "author": "Original: mlsz.hu – the official website of the Hungarian Football Federation / Derivative work: Danyele",
+      "license": "Attribution",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "tags": [
+      "superlig",
+      "tr"
+    ],
+    "nations": [
+      "TR"
+    ]
+  },
+  {
+    "id": "arda-guler",
+    "wikidataId": "Q108159340",
+    "name": "Arda Güler",
+    "category": "football",
+    "birthplace": {
+      "city": "Ankara (Altındağ)",
+      "country": "Turkey",
+      "countryCode": "TR",
+      "lat": 39.9334,
+      "lng": 32.8597
+    },
+    "birthYear": 2005,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Futbola Gençlerbirliği altyapısında başlayan genç yıldız Ankara'nın Altındağ ilçesinde doğdu.",
+      "en": "Arda Güler was born in Altındağ, Ankara, starting his youth career at Gençlerbirliği."
+    },
+    "image": {
+      "portraitPath": "/portraits/arda-guler.jpg",
+      "remoteFallbackUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Arda_G%C3%BCler_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Arda_G%C3%BCler_2025_(cropped).jpg",
+      "author": "LawEnthusiast",
+      "license": "CC BY-SA 4.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "tags": [
+      "superlig",
+      "tr"
+    ],
+    "nations": [
+      "TR"
+    ]
+  },
+  {
+    "id": "mauro-icardi",
+    "wikidataId": "Q136986",
+    "name": "Mauro Icardi",
+    "category": "football",
+    "birthplace": {
+      "city": "Rosario",
+      "country": "Argentina",
+      "countryCode": "AR",
+      "lat": -32.9442,
+      "lng": -60.6505
+    },
+    "birthYear": 1993,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Tıpkı Lionel Messi ve Ángel Di María gibi Arjantin'in Rosario şehrinde doğdu.",
+      "en": "Just like Lionel Messi and Ángel Di María, Icardi was born in Rosario, Argentina."
+    },
+    "image": {
+      "portraitPath": "/portraits/mauro-icardi.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Mauro_Icardi_en_2025.jpg/500px-Mauro_Icardi_en_2025.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mauro_Icardi_en_2025.jpg",
+      "author": "Telefe",
+      "license": "CC BY 3.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "tags": [
+      "superlig",
+      "tr"
+    ],
+    "nations": [
+      "IT",
+      "AR"
+    ]
+  },
+  {
+    "id": "kylian-mbappe",
+    "wikidataId": "Q21621995",
+    "name": "Kylian Mbappé",
+    "category": "football",
+    "birthplace": {
+      "city": "Paris",
+      "country": "France",
+      "countryCode": "FR",
+      "lat": 48.8566,
+      "lng": 2.3522
+    },
+    "birthYear": 1998,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Paris'in 19. bölgesinde doğdu ve banliyödeki Bondy kentinde büyüdü.",
+      "en": "Born in Paris's 19th arrondissement and raised in the suburb of Bondy."
+    },
+    "image": {
+      "portraitPath": "/portraits/kylian-mbappe.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg/500px-Kylian_Mbappe_France_v_Senegal_16_June_2026-391_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg",
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "FR"
+    ]
+  },
+  {
+    "id": "lionel-messi",
+    "wikidataId": "Q615",
+    "name": "Lionel Messi",
+    "category": "football",
+    "birthplace": {
+      "city": "Rosario",
+      "country": "Argentina",
+      "countryCode": "AR",
+      "lat": -32.9442,
+      "lng": -60.6505
+    },
+    "birthYear": 1987,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Rosario'da doğan Messi, 13 yaşında Barcelona altyapısı La Masia'ya geçmek için İspanya'ya taşındı.",
+      "en": "Born in Rosario, Argentina, Messi moved to Spain at age 13 to join Barcelona's La Masia."
+    },
+    "image": {
+      "portraitPath": "/portraits/lionel-messi.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg/500px-Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg",
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "AR",
+      "ES",
+      "IT"
+    ]
+  },
+  {
+    "id": "zinedine-zidane",
+    "wikidataId": "Q1835",
+    "name": "Zinedine Zidane",
+    "category": "football",
+    "birthplace": {
+      "city": "Marseille",
+      "country": "France",
+      "countryCode": "FR",
+      "lat": 43.2965,
+      "lng": 5.3698
+    },
+    "birthYear": 1972,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Cezayir kökenli Fransız efsane, Marsilya'nın La Castellane mahallesinde doğdu.",
+      "en": "Born in the La Castellane district of Marseille, France, to Algerian Kabyle parents."
+    },
+    "image": {
+      "portraitPath": "/portraits/zinedine-zidane.jpg",
+      "remoteFallbackUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Zinedine_Zidane_by_Tasnim_03.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zinedine_Zidane_by_Tasnim_03.jpg",
+      "author": "Hadi Abyar",
+      "license": "CC BY 4.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "FR"
+    ]
+  },
+  {
+    "id": "karim-benzema",
+    "wikidataId": "Q1912",
+    "name": "Karim Benzema",
+    "category": "football",
+    "birthplace": {
+      "city": "Lyon",
+      "country": "France",
+      "countryCode": "FR",
+      "lat": 45.764,
+      "lng": 4.8357
+    },
+    "birthYear": 1987,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Fransa'nın Lyon şehrinde doğdu ve altyapısından yetiştiği Olympique Lyon'da parladı.",
+      "en": "Born in Lyon, France, rising through Olympique Lyonnais' famous academy."
+    },
+    "image": {
+      "portraitPath": "/portraits/karim-benzema.jpg",
+      "remoteFallbackUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Karim_Benzema_during_an_interview_in_2021_%282%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Karim_Benzema_during_an_interview_in_2021_%282%29_%28cropped%29.jpg",
+      "author": "Real Madrid YouTube channel",
+      "license": "CC BY 3.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "FR"
+    ]
+  },
+  {
+    "id": "lamine-yamal",
+    "wikidataId": "Q113704154",
+    "name": "Lamine Yamal",
+    "category": "football",
+    "birthplace": {
+      "city": "Esplugues de Llobregat",
+      "country": "Spain",
+      "countryCode": "ES",
+      "lat": 41.3772,
+      "lng": 2.0884
+    },
+    "birthYear": 2007,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Faslı baba ve Ekvator Gineli annenin oğlu olarak Barselona metropolündeki Esplugues de Llobregat'ta doğdu.",
+      "en": "Born in Esplugues de Llobregat near Barcelona to a Moroccan father and Equatoguinean mother."
+    },
+    "image": {
+      "portraitPath": "/portraits/lamine-yamal.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Lamine_Yamal_Argentina_v_Spain_19_July_2026-214_%28new_cropped%29.jpg/500px-Lamine_Yamal_Argentina_v_Spain_19_July_2026-214_%28new_cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lamine_Yamal_Argentina_v_Spain_19_July_2026-214_(new_cropped).jpg",
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "ES",
+      "GQ",
+      "MA"
+    ]
+  },
+  {
+    "id": "mesut-ozil",
+    "wikidataId": "Q83488",
+    "name": "Mesut Özil",
+    "category": "football",
+    "birthplace": {
+      "city": "Gelsenkirchen",
+      "country": "Germany",
+      "countryCode": "DE",
+      "lat": 51.5177,
+      "lng": 7.0857
+    },
+    "birthYear": 1988,
+    "difficultyTier": 1,
+    "surprise": true,
+    "funFact": {
+      "tr": "Zonguldak kökenli bir ailenin çocuğu olarak Almanya'nın Gelsenkirchen şehrinde doğdu.",
+      "en": "Born in Gelsenkirchen, Germany, to a family originally from Zonguldak, Turkey."
+    },
+    "image": {
+      "portraitPath": "/portraits/mesut-ozil.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Mesut_%C3%96zil_at_Baku_before_2019_UEFA_Europe_League_Final.jpg/500px-Mesut_%C3%96zil_at_Baku_before_2019_UEFA_Europe_League_Final.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mesut_%C3%96zil_at_Baku_before_2019_UEFA_Europe_League_Final.jpg",
+      "author": "Amir Hosseini",
+      "license": "CC BY 4.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "tags": [
+      "superlig",
+      "tr"
+    ],
+    "nations": [
+      "DE",
+      "TR"
+    ]
+  },
+  {
+    "id": "ilkay-gundogan",
+    "wikidataId": "Q161089",
+    "name": "İlkay Gündoğan",
+    "category": "football",
+    "birthplace": {
+      "city": "Gelsenkirchen",
+      "country": "Germany",
+      "countryCode": "DE",
+      "lat": 51.5177,
+      "lng": 7.0857
+    },
+    "birthYear": 1990,
+    "difficultyTier": 1,
+    "surprise": true,
+    "funFact": {
+      "tr": "Türk bir ailenin çocuğu olarak Almanya'nın Ruhr bölgesindeki Gelsenkirchen şehrinde doğdu.",
+      "en": "Born in Gelsenkirchen in Germany's Ruhr region to Turkish parents."
+    },
+    "image": {
+      "portraitPath": "/portraits/ilkay-gundogan.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/%C4%B0lkay_G%C3%BCndo%C4%9Fan_Galatasaray_20261123_%282%29_%28cropped%29.JPG/500px-%C4%B0lkay_G%C3%BCndo%C4%9Fan_Galatasaray_20261123_%282%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C4%B0lkay_G%C3%BCndo%C4%9Fan_Galatasaray_20261123_(2)_(cropped).JPG",
+      "author": "User:Zafer",
+      "license": "CC BY-SA 4.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "tags": [
+      "superlig",
+      "tr"
+    ],
+    "nations": [
+      "DE"
+    ]
+  },
+  {
+    "id": "orkun-kokcu",
+    "wikidataId": "Q56788302",
+    "name": "Orkun Kökçü",
+    "category": "football",
+    "birthplace": {
+      "city": "Haarlem",
+      "country": "Netherlands",
+      "countryCode": "NL",
+      "lat": 52.3874,
+      "lng": 4.6462
+    },
+    "birthYear": 2000,
+    "difficultyTier": 1,
+    "surprise": true,
+    "funFact": {
+      "tr": "Türkiye Milli Takımı orta sahası Hollanda'nın Amsterdam yakınlarındaki Haarlem şehrinde doğdu.",
+      "en": "The Turkey international midfielder was born in Haarlem, Netherlands."
+    },
+    "image": {
+      "portraitPath": "/portraits/orkun-kokcu.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Orkun_K%C3%B6k%C3%A7%C3%BC_20260121_%282%29_-_cropped_version.jpg/500px-Orkun_K%C3%B6k%C3%A7%C3%BC_20260121_%282%29_-_cropped_version.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Orkun_K%C3%B6k%C3%A7%C3%BC_20260121_(2)_-_cropped_version.jpg",
+      "author": "Original: Zafer Derivative work: FootyBystander",
+      "license": "CC BY 4.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "tags": [
+      "superlig",
+      "tr"
+    ],
+    "nations": [
+      "TR",
+      "NL"
+    ]
+  },
+  {
+    "id": "kerem-akturkoglu",
+    "wikidataId": "Q97725322",
+    "name": "Kerem Aktürkoğlu",
+    "category": "football",
+    "birthplace": {
+      "city": "İzmit (Kocaeli)",
+      "country": "Turkey",
+      "countryCode": "TR",
+      "lat": 40.7654,
+      "lng": 29.9408
+    },
+    "birthYear": 1998,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Kocaeli'nin İzmit ilçesinde doğdu ve futbola Gölcükspor altyapısında başladı.",
+      "en": "Born in İzmit, Kocaeli, Turkey."
+    },
+    "image": {
+      "portraitPath": "/portraits/kerem-akturkoglu.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Kerem_Akt%C3%BCrko%C4%9Flu_9_Fenerbah%C3%A7e_20260805_%2811%29.JPG/500px-Kerem_Akt%C3%BCrko%C4%9Flu_9_Fenerbah%C3%A7e_20260805_%2811%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kerem_Akt%C3%BCrko%C4%9Flu_9_Fenerbah%C3%A7e_20260805_(11).JPG",
+      "author": "User:Zafer",
+      "license": "CC BY-SA 4.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "tags": [
+      "superlig",
+      "tr"
+    ],
+    "nations": [
+      "TR"
+    ]
+  },
+  {
+    "id": "burak-yilmaz",
+    "wikidataId": "Q18765",
+    "name": "Burak Yılmaz",
+    "category": "football",
+    "birthplace": {
+      "city": "Antalya",
+      "country": "Turkey",
+      "countryCode": "TR",
+      "lat": 36.8969,
+      "lng": 30.7133
+    },
+    "birthYear": 1985,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Dört büyüklerin hepsinde forma giyen golcü, Antalya'da doğdu ve Antalyaspor'da parladı.",
+      "en": "Born in Antalya, Turkey, starting his professional career at Antalyaspor."
+    },
+    "image": {
+      "portraitPath": "/portraits/burak-yilmaz.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Burak_Y%C4%B1lmaz_20231008_3_%28cropped%29.jpg/960px-Burak_Y%C4%B1lmaz_20231008_3_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Burak_Y%C4%B1lmaz_20231008_3_%28cropped%29.jpg",
+      "author": "Beşiktaş JK",
+      "license": "CC BY 2.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "tags": [
+      "superlig",
+      "tr"
+    ],
+    "nations": [
+      "TR"
+    ]
+  },
+  {
+    "id": "baris-alper-yilmaz",
+    "wikidataId": "Q107352615",
+    "name": "Barış Alper Yılmaz",
+    "category": "football",
+    "birthplace": {
+      "city": "Rize",
+      "country": "Turkey",
+      "countryCode": "TR",
+      "lat": 41.0201,
+      "lng": 40.5234
+    },
+    "birthYear": 2000,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Galatasaray ve Milli Takım'ın hızlı kanat oyuncusu Karadeniz'in Rize kentinde doğdu.",
+      "en": "Born in Rize on Turkey's Black Sea coast."
+    },
+    "image": {
+      "portraitPath": "/portraits/baris-alper-yilmaz.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Bar%C4%B1%C5%9F_Alper_Y%C4%B1lmaz_Galatasaray_20261123_%281%29_%28cropped%29.JPG/500px-Bar%C4%B1%C5%9F_Alper_Y%C4%B1lmaz_Galatasaray_20261123_%281%29_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bar%C4%B1%C5%9F_Alper_Y%C4%B1lmaz_Galatasaray_20261123_(1)_(cropped).JPG",
+      "author": "User:Zafer",
+      "license": "CC BY-SA 4.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "tags": [
+      "superlig",
+      "tr"
+    ],
+    "nations": [
+      "TR"
+    ]
+  },
+  {
+    "id": "fernando-muslera",
+    "wikidataId": "Q203749",
+    "name": "Fernando Muslera",
+    "category": "football",
+    "birthplace": {
+      "city": "Buenos Aires",
+      "country": "Argentina",
+      "countryCode": "AR",
+      "lat": -34.5997,
+      "lng": -58.3819
+    },
+    "birthYear": 1986,
+    "difficultyTier": 2,
+    "surprise": true,
+    "funFact": {
+      "tr": "Fernando Muslera, Buenos Aires (Argentina) doğumlu. Uruguaylı futbolcu",
+      "en": "Fernando Muslera was born in Buenos Aires, Argentina. Uruguayan footballer"
+    },
+    "image": {
+      "portraitPath": "/portraits/fernando-muslera.jpg",
+      "remoteFallbackUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Fernando_Muslera_in_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fernando_Muslera_in_2021.jpg",
+      "author": "Анна Нэсси",
+      "license": "CC BY-SA 3.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "tags": [
+      "tr",
+      "superlig"
+    ],
+    "nations": [
+      "UY"
+    ]
+  },
+  {
+    "id": "hakim-ziyech",
+    "wikidataId": "Q327456",
+    "name": "Hakim Ziyech",
+    "category": "football",
+    "birthplace": {
+      "city": "Dronten",
+      "country": "Netherlands",
+      "countryCode": "NL",
+      "lat": 52.5242,
+      "lng": 5.7125
+    },
+    "birthYear": 1993,
+    "difficultyTier": 2,
+    "surprise": true,
+    "funFact": {
+      "tr": "Hakim Ziyech, Dronten (Netherlands) doğumlu. Faslı futbolcu",
+      "en": "Hakim Ziyech was born in Dronten, Netherlands. Moroccan-Dutch footballer (born 1993)"
+    },
+    "image": {
+      "portraitPath": "/portraits/hakim-ziyech.jpg",
+      "remoteFallbackUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Hakim_Ziyech_2021.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hakim_Ziyech_2021.jpg",
+      "author": "Кирилл Венедиктов",
+      "license": "CC BY-SA 3.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "tags": [
+      "tr",
+      "superlig"
+    ],
+    "nations": [
+      "MA"
+    ]
+  },
+  {
+    "id": "virgil-van-dijk",
+    "wikidataId": "Q133903",
+    "name": "Virgil van Dijk",
+    "category": "football",
+    "birthplace": {
+      "city": "Breda",
+      "country": "Netherlands",
+      "countryCode": "NL",
+      "lat": 51.5719,
+      "lng": 4.7683
+    },
+    "birthYear": 1991,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Hollandalı baba ve Surinamlı annenin oğlu olarak Hollanda'nın Breda şehrinde doğdu.",
+      "en": "Born in Breda, Netherlands, to a Dutch father and a Surinamese mother."
+    },
+    "image": {
+      "portraitPath": "/portraits/virgil-van-dijk.jpg",
+      "remoteFallbackUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/20160604_AUT_NED_8876_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:20160604_AUT_NED_8876_%28cropped%29.jpg",
+      "author": "Ailura",
+      "license": "CC BY-SA 3.0 at",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "NL"
+    ]
+  },
+  {
+    "id": "harry-kane",
+    "wikidataId": "Q969725",
+    "name": "Harry Kane",
+    "category": "football",
+    "birthplace": {
+      "city": "London (Walthamstow)",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "lat": 51.5886,
+      "lng": -0.0118
+    },
+    "birthYear": 1993,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "İngiltere Milli Takımı'nın en golcü oyuncusu Londra'nın Walthamstow bölgesinde doğdu.",
+      "en": "England's all-time top scorer was born in Walthamstow, London."
+    },
+    "image": {
+      "portraitPath": "/portraits/harry-kane.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Harry_Kane_England_v_Ghana_23_June_2026-219_%28cropped%29.jpg/500px-Harry_Kane_England_v_Ghana_23_June_2026-219_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Ghana_23_June_2026-219_(cropped).jpg",
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "GB"
+    ]
+  },
+  {
+    "id": "emma-watson",
+    "wikidataId": "Q39476",
+    "name": "Emma Watson",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "Paris",
+      "country": "France",
+      "countryCode": "FR",
+      "lat": 48.8566,
+      "lng": 2.3522
+    },
+    "birthYear": 1990,
+    "difficultyTier": 1,
+    "surprise": true,
+    "funFact": {
+      "tr": "İngiliz oyuncu Harry Potter yıldızı olsa da ailesinin yaşadığı Paris'te doğdu.",
+      "en": "Though quintessentially British, Emma Watson was born in Paris, France."
+    },
+    "image": {
+      "portraitPath": "/portraits/emma-watson.jpg",
+      "remoteFallbackUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Emma_Watson_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Emma_Watson_2013.jpg",
+      "author": "Georges Biard",
+      "license": "CC BY-SA 3.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "GB"
+    ]
+  },
+  {
+    "id": "nicole-kidman",
+    "wikidataId": "Q37459",
+    "name": "Nicole Kidman",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "Honolulu (Hawaii)",
+      "country": "United States",
+      "countryCode": "US",
+      "lat": 21.3069,
+      "lng": -157.8583
+    },
+    "birthYear": 1967,
+    "difficultyTier": 1,
+    "surprise": true,
+    "funFact": {
+      "tr": "Avustralyalı olarak bilinse de babasının eğitim yılları sırasında Hawaii'nin Honolulu kentinde doğdu.",
+      "en": "Known as Australian, Kidman was actually born in Honolulu, Hawaii, while her parents studied there."
+    },
+    "image": {
+      "portraitPath": "/portraits/nicole-kidman.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/MKr384262_Nicole_Kidman_%28Women_In_Motion%2C_Cannes_2025%29.jpg/500px-MKr384262_Nicole_Kidman_%28Women_In_Motion%2C_Cannes_2025%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MKr384262_Nicole_Kidman_(Women_In_Motion,_Cannes_2025).jpg",
+      "author": "Martin Kraft",
+      "license": "CC BY-SA 4.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "US",
+      "AU"
+    ]
+  },
+  {
+    "id": "leonardo-dicaprio",
+    "wikidataId": "Q38111",
+    "name": "Leonardo DiCaprio",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "Los Angeles",
+      "country": "United States",
+      "countryCode": "US",
+      "lat": 34.0522,
+      "lng": -118.2437
+    },
+    "birthYear": 1974,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Hollywood'da doğdu; annesi Floransa'da Da Vinci tablosuna bakarken karnında tekme attığı için Leonardo adını aldı.",
+      "en": "Born in Los Angeles and named after Leonardo da Vinci after he kicked in his mother's womb in Florence."
+    },
+    "image": {
+      "portraitPath": "/portraits/leonardo-dicaprio.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Leonardo_DiCaprio_-_BFI_Southbank_3_%28crop%29.jpg/500px-Leonardo_DiCaprio_-_BFI_Southbank_3_%28crop%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Leonardo_DiCaprio_-_BFI_Southbank_3_(crop).jpg",
+      "author": "Raph_PH",
+      "license": "CC BY 4.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "US"
+    ]
+  },
+  {
+    "id": "scarlett-johansson",
+    "wikidataId": "Q34436",
+    "name": "Scarlett Johansson",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "New York City",
+      "country": "United States",
+      "countryCode": "US",
+      "lat": 40.7128,
+      "lng": -74.006
+    },
+    "birthYear": 1984,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Manhattan, New York'ta Danimarkalı bir mimar babanın kızı olarak doğdu.",
+      "en": "Born in Manhattan, New York City, to a Danish architect father and American mother."
+    },
+    "image": {
+      "portraitPath": "/portraits/scarlett-johansson.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Scarlett_Johansson-8588.jpg/500px-Scarlett_Johansson-8588.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Scarlett_Johansson-8588.jpg",
+      "author": "Harald Krichel",
+      "license": "CC BY-SA 4.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "US"
+    ]
+  },
+  {
+    "id": "timothee-chalamet",
+    "wikidataId": "Q19877770",
+    "name": "Timothée Chalamet",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "New York City",
+      "country": "United States",
+      "countryCode": "US",
+      "lat": 40.7128,
+      "lng": -74.006
+    },
+    "birthYear": 1995,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Fransızca ismi nedeniyle Paris sanılsa da Manhattan'ın Hell's Kitchen mahallesinde doğdu.",
+      "en": "Despite his French name, Chalamet was born in Hell's Kitchen, Manhattan, New York."
+    },
+    "image": {
+      "portraitPath": "/portraits/timothee-chalamet.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Timoth%C3%A9e_Chalamet-63541_%28cropped%29.jpg/500px-Timoth%C3%A9e_Chalamet-63541_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Timoth%C3%A9e_Chalamet-63541_(cropped).jpg",
+      "author": "Harald Krichel",
+      "license": "CC BY-SA 4.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "US",
+      "FR"
+    ]
+  },
+  {
+    "id": "al-pacino",
+    "wikidataId": "Q41163",
+    "name": "Al Pacino",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "New York City (East Harlem)",
+      "country": "United States",
+      "countryCode": "US",
+      "lat": 40.7957,
+      "lng": -73.9389
+    },
+    "birthYear": 1940,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Sicilya kökenli bir ailenin çocuğu olarak Manhattan'ın East Harlem bölgesinde doğdu.",
+      "en": "Born in East Harlem, Manhattan, New York, to Sicilian-American parents."
+    },
+    "image": {
+      "portraitPath": "/portraits/al-pacino.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/ALPACINO_0234e_%2830401875260%29_%28cropped%29.jpg/500px-ALPACINO_0234e_%2830401875260%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:ALPACINO_0234e_(30401875260)_(cropped).jpg",
+      "author": "Embajada de EEUU en la Argentina",
+      "license": "CC BY 2.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "US"
+    ]
+  },
+  {
+    "id": "idris-elba",
+    "wikidataId": "Q342604",
+    "name": "Idris Elba",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "London (Hackney)",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "lat": 51.545,
+      "lng": -0.0553
+    },
+    "birthYear": 1972,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Sierra Leoneli baba ve Ganalı annenin oğlu olarak Londra'nın Hackney bölgesinde doğdu.",
+      "en": "Born in Hackney, London, to a Sierra Leonean father and Ghanaian mother."
+    },
+    "image": {
+      "portraitPath": "/portraits/idris-elba.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Idris_Elba_in_2024_%28cropped%29.jpg/500px-Idris_Elba_in_2024_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Idris_Elba_in_2024_(cropped).jpg",
+      "author": "Simon Dawson / No 10 Downing Street",
+      "license": "OGL 3",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "GB",
+      "SL"
+    ]
+  },
+  {
+    "id": "saoirse-ronan",
+    "wikidataId": "Q228603",
+    "name": "Saoirse Ronan",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "New York City (The Bronx)",
+      "country": "United States",
+      "countryCode": "US",
+      "lat": 40.8448,
+      "lng": -73.8648
+    },
+    "birthYear": 1994,
+    "difficultyTier": 2,
+    "surprise": true,
+    "funFact": {
+      "tr": "İrlanda sinemasının en ünlü yüzlerinden olsa da aslında New York'un Bronx bölgesinde doğdu; 3 yaşında İrlanda'ya döndü!",
+      "en": "Though iconically Irish, Saoirse Ronan was born in The Bronx, New York City!"
+    },
+    "image": {
+      "portraitPath": "/portraits/saoirse-ronan.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/MKr349648_Saoirse_Ronan_%28The_Outrun%2C_Berlinale_2024%29.jpg/500px-MKr349648_Saoirse_Ronan_%28The_Outrun%2C_Berlinale_2024%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MKr349648_Saoirse_Ronan_(The_Outrun,_Berlinale_2024).jpg",
+      "author": "Martin Kraft",
+      "license": "CC BY-SA 4.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "IE",
+      "US"
+    ]
+  },
+  {
+    "id": "jean-reno",
+    "wikidataId": "Q43697",
+    "name": "Jean Reno",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "Casablanca",
+      "country": "Morocco",
+      "countryCode": "MA",
+      "lat": 33.5731,
+      "lng": -7.5898
+    },
+    "birthYear": 1948,
+    "difficultyTier": 2,
+    "surprise": true,
+    "funFact": {
+      "tr": "Léon'un efsane Fransız aktörü aslında İspanyol bir ailenin çocuğu olarak Fas'ın Kazablanka şehrinde doğdu!",
+      "en": "The iconic French star of Léon was born in Casablanca, Morocco, to Spanish parents!"
+    },
+    "image": {
+      "portraitPath": "/portraits/jean-reno.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Jean_Reno_Cannes_2016.jpg/500px-Jean_Reno_Cannes_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jean_Reno_Cannes_2016.jpg",
+      "author": "Georges Biard",
+      "license": "CC BY-SA 3.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "ES",
+      "FR"
+    ]
+  },
+  {
+    "id": "daniel-bruhl",
+    "wikidataId": "Q58592",
+    "name": "Daniel Brühl",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "Barcelona",
+      "country": "Spain",
+      "countryCode": "ES",
+      "lat": 41.3874,
+      "lng": 2.1686
+    },
+    "birthYear": 1978,
+    "difficultyTier": 2,
+    "surprise": true,
+    "funFact": {
+      "tr": "Alman sinemasının ünlü yıldızı aslında Katalan annesinin memleketi Barselona'da doğdu!",
+      "en": "Though famous in German cinema, Brühl was born in Barcelona, Spain, to a Catalan mother!"
+    },
+    "image": {
+      "portraitPath": "/portraits/daniel-bruhl.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/MJK_68238_Daniel_Br%C3%BChl_%28Berlinale_2020%29.jpg/500px-MJK_68238_Daniel_Br%C3%BChl_%28Berlinale_2020%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:MJK_68238_Daniel_Br%C3%BChl_(Berlinale_2020).jpg",
+      "author": "Martin Kraft",
+      "license": "CC BY-SA 4.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "ES",
+      "DE"
+    ]
+  },
+  {
+    "id": "rami-malek",
+    "wikidataId": "Q375590",
+    "name": "Rami Malek",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "Torrance (California)",
+      "country": "United States",
+      "countryCode": "US",
+      "lat": 33.8358,
+      "lng": -118.3406
+    },
+    "birthYear": 1981,
+    "difficultyTier": 2,
+    "surprise": false,
+    "funFact": {
+      "tr": "Mısırlı göçmen bir ailenin çocuğu olarak Kaliforniya'nın Torrance kentinde doğdu.",
+      "en": "Born in Torrance, California, to Egyptian immigrant parents."
+    },
+    "image": {
+      "portraitPath": "/portraits/rami-malek.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Rami_Malek_in_2015_%282%29_%28cropped%29.jpg/500px-Rami_Malek_in_2015_%282%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rami_Malek_in_2015_(2)_(cropped).jpg",
+      "author": "Dominick D",
+      "license": "CC BY 2.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "US",
+      "EG"
+    ]
+  },
+  {
+    "id": "meryem-uzerli",
+    "wikidataId": "Q77039",
+    "name": "Meryem Uzerli",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "Kassel",
+      "country": "Germany",
+      "countryCode": "DE",
+      "lat": 51.3158,
+      "lng": 9.4979
+    },
+    "birthYear": 1983,
+    "difficultyTier": 2,
+    "surprise": true,
+    "funFact": {
+      "tr": "Meryem Uzerli, Kassel (Germany) doğumlu. Türk-Alman oyuncu",
+      "en": "Meryem Uzerli was born in Kassel, Germany. Turkish-German actor (born 1983)"
+    },
+    "image": {
+      "portraitPath": "/portraits/meryem-uzerli.jpg",
+      "remoteFallbackUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Meryem_Sarah_Uzerli.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meryem_Sarah_Uzerli.jpg",
+      "author": "A.stwlt",
+      "license": "CC0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "tags": [
+      "tr",
+      "tr_celeb"
+    ],
+    "nations": [
+      "TR",
+      "DE"
+    ]
+  },
+  {
+    "id": "tarik-akan",
+    "wikidataId": "Q2064734",
+    "name": "Tarık Akan",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "Istanbul",
+      "country": "Türkiye",
+      "countryCode": "TR",
+      "lat": 41.01,
+      "lng": 28.9603
+    },
+    "birthYear": 1949,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Tarık Akan, İstanbul (Türkiye) doğumlu. Türk sinema sanatçısı (1949–2016).",
+      "en": "Tarık Akan was born in Istanbul, Türkiye. Turkish actor and film producer (1949–2016)."
+    },
+    "image": {
+      "portraitPath": "/portraits/tarik-akan.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a9/Tar%C4%B1k_Akan.jpg/960px-Tar%C4%B1k_Akan.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tar%C4%B1k_Akan.jpg",
+      "author": "Ozgur Poyrazoglu",
+      "license": "CC BY-SA 2.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "TR"
+    ],
+    "added": true,
+    "tags": [
+      "tr",
+      "tr_celeb"
+    ]
+  },
+  {
+    "id": "merve-dizdar",
+    "wikidataId": "Q26234867",
+    "name": "Merve Dizdar",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "İzmir",
+      "country": "Türkiye",
+      "countryCode": "TR",
+      "lat": 38.4127,
+      "lng": 27.1384
+    },
+    "birthYear": 1986,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Merve Dizdar, İzmir (Türkiye) doğumlu. Türk oyuncu ve seslendirme sanatçısı.",
+      "en": "Merve Dizdar was born in İzmir, Türkiye. Turkish actor (born 1986)."
+    },
+    "image": {
+      "portraitPath": "/portraits/merve-dizdar.jpg",
+      "remoteFallbackUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Merve_Dizdar_%28cropped%29.png",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Merve_Dizdar_(cropped).png",
+      "author": "Yerçekimi",
+      "license": "CC BY 3.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "TR"
+    ],
+    "added": true,
+    "tags": [
+      "tr",
+      "tr_celeb"
+    ]
+  },
+  {
+    "id": "halit-akcatepe",
+    "wikidataId": "Q3126013",
+    "name": "Halit Akçatepe",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "Üsküdar",
+      "country": "Türkiye",
+      "countryCode": "TR",
+      "lat": 41.0167,
+      "lng": 29.0167
+    },
+    "birthYear": 1938,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Halit Akçatepe, Üsküdar (Türkiye) doğumlu. Türk sinema sanatçısı (1938–2017).",
+      "en": "Halit Akçatepe was born in Üsküdar, Türkiye. Turkish actor (1938–2017)."
+    },
+    "image": {
+      "portraitPath": "/portraits/halit-akcatepe.jpg",
+      "remoteFallbackUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Halit_Ak%C3%A7atepe.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Halit_Ak%C3%A7atepe.jpg",
+      "author": "Serkan Yakın",
+      "license": "CC BY-SA 3.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "TR"
+    ],
+    "added": true,
+    "tags": [
+      "tr",
+      "tr_celeb"
+    ]
+  },
+  {
+    "id": "nuri-bilge-ceylan",
+    "wikidataId": "Q724172",
+    "name": "Nuri Bilge Ceylan",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "Istanbul",
+      "country": "Türkiye",
+      "countryCode": "TR",
+      "lat": 41.01,
+      "lng": 28.9603
+    },
+    "birthYear": 1959,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Nuri Bilge Ceylan, İstanbul (Türkiye) doğumlu. Türk yönetmen, senarist, film yapımcısı ve fotoğrafçı.",
+      "en": "Nuri Bilge Ceylan was born in Istanbul, Türkiye. Turkish film director and producer (born 1959)."
+    },
+    "image": {
+      "portraitPath": "/portraits/nuri-bilge-ceylan.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Nuri_Bilge_Ceylan%2C_Cines_del_Sur.jpg/960px-Nuri_Bilge_Ceylan%2C_Cines_del_Sur.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nuri_Bilge_Ceylan,_Cines_del_Sur.jpg",
+      "author": "Cines del Sur Granada Film Festival from Spain",
+      "license": "CC BY-SA 2.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "TR"
+    ],
+    "added": true,
+    "tags": [
+      "tr",
+      "tr_celeb"
+    ]
+  },
+  {
+    "id": "mazhar-alanson",
+    "wikidataId": "Q6798489",
+    "name": "Mazhar Alanson",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "Ankara",
+      "country": "Türkiye",
+      "countryCode": "TR",
+      "lat": 39.9358,
+      "lng": 32.8387
+    },
+    "birthYear": 1950,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Mazhar Alanson, Ankara (Türkiye) doğumlu. Türk müzisyen ve oyuncu.",
+      "en": "Mazhar Alanson was born in Ankara, Türkiye. Turkish musician, guitarist, member of the popular Turkish pop music band MFÖ and actor."
+    },
+    "image": {
+      "portraitPath": "/portraits/mazhar-alanson.jpg",
+      "remoteFallbackUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/Mazhar_Alanson_2009.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mazhar_Alanson_2009.jpg",
+      "author": "The original uploader was İnsanperver at Turkish Wikipedia . -- Original author: Sbrac",
+      "license": "CC BY 2.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "TR"
+    ],
+    "added": true,
+    "tags": [
+      "tr",
+      "tr_celeb"
+    ]
+  },
+  {
+    "id": "hulya-avsar",
+    "wikidataId": "Q246938",
+    "name": "Hülya Avşar",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "Edremit",
+      "country": "Türkiye",
+      "countryCode": "TR",
+      "lat": 39.5961,
+      "lng": 27.0244
+    },
+    "birthYear": 1963,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Hülya Avşar, Edremit (Türkiye) doğumlu. Türk oyuncu ve şarkıcı.",
+      "en": "Hülya Avşar was born in Edremit, Türkiye. Turkish actor and singer (born 1963)."
+    },
+    "image": {
+      "portraitPath": "/portraits/hulya-avsar.jpg",
+      "remoteFallbackUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/H%C3%BClya_Av%C5%9Far.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:H%C3%BClya_Av%C5%9Far.jpg",
+      "author": "Loyka Productions",
+      "license": "CC BY 3.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "TR"
+    ],
+    "added": true,
+    "tags": [
+      "tr",
+      "tr_celeb"
+    ]
+  },
+  {
+    "id": "ozcan-deniz",
+    "wikidataId": "Q307737",
+    "name": "Özcan Deniz",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "Ankara",
+      "country": "Türkiye",
+      "countryCode": "TR",
+      "lat": 39.9358,
+      "lng": 32.8387
+    },
+    "birthYear": 1972,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Özcan Deniz, Ankara (Türkiye) doğumlu. Türk şarkıcı ve oyuncu.",
+      "en": "Özcan Deniz was born in Ankara, Türkiye. Turkish actor and director (born 1972)."
+    },
+    "image": {
+      "portraitPath": "/portraits/ozcan-deniz.jpg",
+      "remoteFallbackUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/%C3%96zcan_Deniz.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%C3%96zcan_Deniz.jpg",
+      "author": "İstanbullu Gelin",
+      "license": "CC BY 3.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "TR"
+    ],
+    "added": true,
+    "tags": [
+      "tr",
+      "tr_celeb"
+    ]
+  },
+  {
+    "id": "can-bonomo",
+    "wikidataId": "Q319907",
+    "name": "Can Bonomo",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "İzmir",
+      "country": "Türkiye",
+      "countryCode": "TR",
+      "lat": 38.4127,
+      "lng": 27.1384
+    },
+    "birthYear": 1987,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Can Bonomo, İzmir (Türkiye) doğumlu. Türk şarkıcı.",
+      "en": "Can Bonomo was born in İzmir, Türkiye. Turkish singer (born 1987)."
+    },
+    "image": {
+      "portraitPath": "/portraits/can-bonomo.jpg",
+      "remoteFallbackUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/CanBonomo.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CanBonomo.jpg",
+      "author": "Maneki Neko",
+      "license": "CC BY-SA 3.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "TR"
+    ],
+    "added": true,
+    "tags": [
+      "tr",
+      "tr_celeb"
+    ]
+  },
+  {
+    "id": "feyyaz-duman",
+    "wikidataId": "Q95786725",
+    "name": "Feyyaz Duman",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "Mardin",
+      "country": "Türkiye",
+      "countryCode": "TR",
+      "lat": 37.3131,
+      "lng": 40.735
+    },
+    "birthYear": 1982,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Feyyaz Duman, Mardin (Türkiye) doğumlu. Türk oyuncu.",
+      "en": "Feyyaz Duman was born in Mardin, Türkiye. Turkish actor (born 1982)."
+    },
+    "image": {
+      "portraitPath": "/portraits/feyyaz-duman.jpg",
+      "remoteFallbackUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Feyyaz_Duman_at_Berlin_Film_Festival_2026%2C_%28P1230950%29_%28cropped%29.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Feyyaz_Duman_at_Berlin_Film_Festival_2026,_(P1230950)_(cropped).jpg",
+      "author": "User:Celestinesucess",
+      "license": "CC BY-SA 4.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "TR"
+    ],
+    "added": true,
+    "tags": [
+      "tr",
+      "tr_celeb"
+    ]
+  },
+  {
+    "id": "nurgul-yesilcay",
+    "wikidataId": "Q256292",
+    "name": "Nurgül Yeşilçay",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "Afyonkarahisar",
+      "country": "Türkiye",
+      "countryCode": "TR",
+      "lat": 38.7581,
+      "lng": 30.5386
+    },
+    "birthYear": 1976,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Nurgül Yeşilçay, Afyonkarahisar (Türkiye) doğumlu. Türk oyuncu.",
+      "en": "Nurgül Yeşilçay was born in Afyonkarahisar, Türkiye. Turkish actor (born 1976)."
+    },
+    "image": {
+      "portraitPath": "/portraits/nurgul-yesilcay.jpg",
+      "remoteFallbackUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Nurg%C3%BCl_Ye%C5%9Fil%C3%A7ay.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nurg%C3%BCl_Ye%C5%9Fil%C3%A7ay.jpg",
+      "author": "Tims Prodüksiyon Film",
+      "license": "CC BY 4.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "TR"
+    ],
+    "added": true,
+    "tags": [
+      "tr",
+      "tr_celeb"
+    ]
+  },
+  {
+    "id": "turabi-camkiran",
+    "wikidataId": "Q95869434",
+    "name": "Turabi Çamkıran",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "Mersin",
+      "country": "Türkiye",
+      "countryCode": "TR",
+      "lat": 36.8,
+      "lng": 34.6167
+    },
+    "birthYear": 1987,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Turabi Çamkıran, Mersin (Türkiye) doğumlu. Türk oyuncu.",
+      "en": "Turabi Çamkıran was born in Mersin, Türkiye. Turkish actor (born 1987)."
+    },
+    "image": {
+      "portraitPath": "/portraits/turabi-camkiran.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Turabi_%C3%87amk%C4%B1ran_%28cropped%29.jpg/960px-Turabi_%C3%87amk%C4%B1ran_%28cropped%29.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Turabi_%C3%87amk%C4%B1ran_(cropped).jpg",
+      "author": "Mehmet Çamkıran",
+      "license": "CC BY 3.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "TR"
+    ],
+    "added": true,
+    "tags": [
+      "tr",
+      "tr_celeb"
+    ]
+  },
+  {
+    "id": "acun-ilicali",
+    "wikidataId": "Q328247",
+    "name": "Acun Ilıcalı",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "Edirne",
+      "country": "Türkiye",
+      "countryCode": "TR",
+      "lat": 41.673,
+      "lng": 26.5736
+    },
+    "birthYear": 1969,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Acun Ilıcalı, Edirne (Türkiye) doğumlu. Türk televizyoncu ve iş insanı.",
+      "en": "Acun Ilıcalı was born in Edirne, Türkiye. Turkish television personality, producer, actor and sport journalist."
+    },
+    "image": {
+      "portraitPath": "/portraits/acun-ilicali.jpg",
+      "remoteFallbackUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/AcunIl%C4%B1cal%C4%B1.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:AcunIl%C4%B1cal%C4%B1.jpg",
+      "author": "Serkan Yakın",
+      "license": "CC BY-SA 3.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "TR"
+    ],
+    "added": true,
+    "tags": [
+      "tr",
+      "tr_celeb"
+    ]
+  },
+  {
+    "id": "caner-cindoruk",
+    "wikidataId": "Q6062254",
+    "name": "Caner Cindoruk",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "Adana",
+      "country": "Türkiye",
+      "countryCode": "TR",
+      "lat": 36.9864,
+      "lng": 35.3253
+    },
+    "birthYear": 1980,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Caner Cindoruk, Adana (Türkiye) doğumlu. Türk oyuncu.",
+      "en": "Caner Cindoruk was born in Adana, Türkiye. Turkish actor (born 1980)."
+    },
+    "image": {
+      "portraitPath": "/portraits/caner-cindoruk.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Caner_Cindoruk_at_Berlinale_2026.jpg/960px-Caner_Cindoruk_at_Berlinale_2026.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caner_Cindoruk_at_Berlinale_2026.jpg",
+      "author": "Elena Ternovaja",
+      "license": "CC BY-SA 3.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "TR"
+    ],
+    "added": true,
+    "tags": [
+      "tr",
+      "tr_celeb"
+    ]
+  },
+  {
+    "id": "keremcem",
+    "wikidataId": "Q3643128",
+    "name": "Keremcem",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "Muğla",
+      "country": "Türkiye",
+      "countryCode": "TR",
+      "lat": 37.2167,
+      "lng": 28.3667
+    },
+    "birthYear": 1977,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Keremcem, Muğla (Türkiye) doğumlu. Türk şarkıcı ve oyuncu.",
+      "en": "Keremcem was born in Muğla, Türkiye. Turkish actor and singer (born 1977)."
+    },
+    "image": {
+      "portraitPath": "/portraits/keremcem.jpg",
+      "remoteFallbackUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Keremcem.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keremcem.jpg",
+      "author": "Küçükçekmece",
+      "license": "CC BY-SA 2.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "TR"
+    ],
+    "added": true,
+    "tags": [
+      "tr",
+      "tr_celeb"
+    ]
+  },
+  {
+    "id": "riza-calimbay",
+    "wikidataId": "Q378768",
+    "name": "Rıza Çalımbay",
+    "category": "football",
+    "birthplace": {
+      "city": "Sivas",
+      "country": "Türkiye",
+      "countryCode": "TR",
+      "lat": 39.75,
+      "lng": 37.0167
+    },
+    "birthYear": 1963,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Rıza Çalımbay, Sivas (Türkiye) doğumlu. Türk futbolcu ve teknik direktör.",
+      "en": "Rıza Çalımbay was born in Sivas, Türkiye. Turkish association football player and manager."
+    },
+    "image": {
+      "portraitPath": "/portraits/riza-calimbay.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/R%C4%B1za_%C3%87al%C4%B1mbay_20231111_%28cropped%29.jpg/960px-R%C4%B1za_%C3%87al%C4%B1mbay_20231111_%28cropped%29.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%C4%B1za_%C3%87al%C4%B1mbay_20231111_(cropped).jpg",
+      "author": "Beşiktaş JK",
+      "license": "CC BY 2.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "TR"
+    ],
+    "added": true,
+    "tags": [
+      "tr",
+      "superlig"
+    ]
+  },
+  {
+    "id": "mehmet-ozdilek",
+    "wikidataId": "Q1388954",
+    "name": "Mehmet Özdilek",
+    "category": "football",
+    "birthplace": {
+      "city": "Samsun",
+      "country": "Türkiye",
+      "countryCode": "TR",
+      "lat": 41.2867,
+      "lng": 36.33
+    },
+    "birthYear": 1966,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Mehmet Özdilek, Samsun (Türkiye) doğumlu. Türk futbolcu ve teknik direktör.",
+      "en": "Mehmet Özdilek was born in Samsun, Türkiye. Turkish association football player (born 1966)."
+    },
+    "image": {
+      "portraitPath": "/portraits/mehmet-ozdilek.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Mehmet_%C3%96zdilek.jpg/960px-Mehmet_%C3%96zdilek.jpg",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mehmet_%C3%96zdilek.jpg",
+      "author": "AntalyasporFC",
+      "license": "CC BY-SA 3.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "TR"
+    ],
+    "added": true,
+    "tags": [
+      "tr",
+      "superlig"
+    ]
+  },
+  {
+    "id": "hasan-sas",
+    "wikidataId": "Q313474",
+    "name": "Hasan Şaş",
+    "category": "football",
+    "birthplace": {
+      "city": "Karataş",
+      "country": "Türkiye",
+      "countryCode": "TR",
+      "lat": 36.5724,
+      "lng": 35.378
+    },
+    "birthYear": 1976,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Hasan Şaş, Karataş (Türkiye) doğumlu. Türk futbolcu.",
+      "en": "Hasan Şaş was born in Karataş, Türkiye. Turkish association football player (born 1976)."
+    },
+    "image": {
+      "portraitPath": "/portraits/hasan-sas.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/HasanSas.JPG/960px-HasanSas.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:HasanSas.JPG",
+      "author": "Ultraslansi",
+      "license": "CC BY-SA 3.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "TR"
+    ],
+    "added": true,
+    "tags": [
+      "tr",
+      "superlig"
+    ]
+  },
+  {
+    "id": "bukayo-saka",
+    "wikidataId": "Q59306386",
+    "name": "Bukayo Saka",
+    "category": "football",
+    "birthplace": {
+      "city": "London (Ealing)",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "lat": 51.513,
+      "lng": -0.3089
+    },
+    "birthYear": 2001,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Nijeryalı bir ailenin çocuğu olarak Batı Londra'daki Ealing bölgesinde doğdu.",
+      "en": "Born in Ealing, West London, to Nigerian parents."
+    },
+    "image": {
+      "portraitPath": "/portraits/bukayo-saka.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Bukayo_Saka_England_v_Ghana_23_June_2026-057_%28cropped%29.jpg/500px-Bukayo_Saka_England_v_Ghana_23_June_2026-057_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bukayo_Saka_England_v_Ghana_23_June_2026-057_(cropped).jpg",
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "GB"
+    ]
+  },
+  {
+    "id": "jamal-musiala",
+    "wikidataId": "Q96072055",
+    "name": "Jamal Musiala",
+    "category": "football",
+    "birthplace": {
+      "city": "Stuttgart",
+      "country": "Germany",
+      "countryCode": "DE",
+      "lat": 48.7758,
+      "lng": 9.1829
+    },
+    "birthYear": 2003,
+    "difficultyTier": 1,
+    "surprise": true,
+    "funFact": {
+      "tr": "İngiltere'de büyüyüp İngiltere genç milli takımlarında oynasa da Almanya'nın Stuttgart kentinde doğdu.",
+      "en": "Raised in England and capped for England youth teams, Musiala was born in Stuttgart, Germany."
+    },
+    "image": {
+      "portraitPath": "/portraits/jamal-musiala.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Jamal_Musiala_Ecuador_v_Germany_25_June_2026-174_%28cropped%29.jpg/500px-Jamal_Musiala_Ecuador_v_Germany_25_June_2026-174_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jamal_Musiala_Ecuador_v_Germany_25_June_2026-174_(cropped).jpg",
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "DE",
+      "GB"
+    ]
+  },
+  {
+    "id": "paulo-dybala",
+    "wikidataId": "Q166317",
+    "name": "Paulo Dybala",
+    "category": "football",
+    "birthplace": {
+      "city": "Laguna Larga (Córdoba)",
+      "country": "Argentina",
+      "countryCode": "AR",
+      "lat": -31.7764,
+      "lng": -63.8022
+    },
+    "birthYear": 1993,
+    "difficultyTier": 2,
+    "surprise": false,
+    "funFact": {
+      "tr": "Arjantin'in Córdoba eyaletindeki Laguna Larga kasabasında Polonya ve İtalya kökenli bir ailede doğdu.",
+      "en": "Born in Laguna Larga, Córdoba, Argentina, with Polish and Italian ancestry."
+    },
+    "image": {
+      "portraitPath": "/portraits/paulo-dybala.jpg",
+      "remoteFallbackUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%AE%D0%B2%D0%B5%D0%BD%D1%82%D1%83%D1%81%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2020_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_1153905_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B0%D1%82%D1%87_%C2%AB%D0%94%D0%B8%D0%BD%D0%B0%D0%BC%D0%BE%C2%BB_-_%C2%AB%D0%AE%D0%B2%D0%B5%D0%BD%D1%82%D1%83%D1%81%C2%BB_0-2._20_%D0%BE%D0%BA%D1%82%D1%8F%D0%B1%D1%80%D1%8F_2020_%D0%B3%D0%BE%D0%B4%D0%B0_%E2%80%94_1153905_(cropped).jpg",
+      "author": "Olga Shcherbytska",
+      "license": "CC BY-SA 4.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "AR",
+      "IT"
+    ]
+  },
+  {
+    "id": "achraf-hakimi",
+    "wikidataId": "Q26932598",
+    "name": "Achraf Hakimi",
+    "category": "football",
+    "birthplace": {
+      "city": "Madrid",
+      "country": "Spain",
+      "countryCode": "ES",
+      "lat": 40.4168,
+      "lng": -3.7038
+    },
+    "birthYear": 1998,
+    "difficultyTier": 1,
+    "surprise": true,
+    "funFact": {
+      "tr": "Fas Milli Takımı'nın yıldız sağ beki İspanya'nın başkenti Madrid'de doğdu ve Real Madrid altyapısında yetişti.",
+      "en": "Morocco's star full-back was born in Madrid, Spain, and grew up in Real Madrid's academy."
+    },
+    "image": {
+      "portraitPath": "/portraits/achraf-hakimi.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Achraf_Hakimi_Morocco_v_Norway_7_June_2026-16.jpg/500px-Achraf_Hakimi_Morocco_v_Norway_7_June_2026-16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Achraf_Hakimi_Morocco_v_Norway_7_June_2026-16.jpg",
+      "author": "Bryan Berlin",
+      "license": "CC BY-SA 4.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "ES",
+      "MA"
+    ]
+  },
+  {
+    "id": "zlatan-ibrahimovic",
+    "wikidataId": "Q46896",
+    "name": "Zlatan Ibrahimović",
+    "category": "football",
+    "birthplace": {
+      "city": "Malmö",
+      "country": "Sweden",
+      "countryCode": "SE",
+      "lat": 55.605,
+      "lng": 13.0038
+    },
+    "birthYear": 1981,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Boşnak baba ve Hırvat annenin oğlu olarak İsveç'in güneyindeki Malmö şehrinde doğdu.",
+      "en": "Born in Malmö, Sweden, to a Bosniak father and a Croat mother."
+    },
+    "image": {
+      "portraitPath": "/portraits/zlatan-ibrahimovic.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Zlatan_Ibrahimovi%C4%87_nyc.jpg/500px-Zlatan_Ibrahimovi%C4%87_nyc.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zlatan_Ibrahimovi%C4%87_nyc.jpg",
+      "author": "Colleen Sturtevant",
+      "license": "CC BY-SA 4.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "SE"
+    ]
+  },
+  {
+    "id": "wayne-rooney",
+    "wikidataId": "Q266613",
+    "name": "Wayne Rooney",
+    "category": "football",
+    "birthplace": {
+      "city": "Liverpool (Croxteth)",
+      "country": "United Kingdom",
+      "countryCode": "GB",
+      "lat": 53.448,
+      "lng": -2.8935
+    },
+    "birthYear": 1985,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Liverpool'un Croxteth mahallesinde doğdu ve futbola Everton altyapısında başladı.",
+      "en": "Born in Croxteth, Liverpool, coming through Everton's academy before joining Manchester United."
+    },
+    "image": {
+      "portraitPath": "/portraits/wayne-rooney.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Wayne_Rooney_%2850121495731%29_%28cropped%29.jpg/500px-Wayne_Rooney_%2850121495731%29_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Wayne_Rooney_(50121495731)_(cropped).jpg",
+      "author": "All-Pro Reels from District of Columbia, USA",
+      "license": "CC BY-SA 2.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "GB"
+    ]
+  },
+  {
+    "id": "hami-mandirali",
+    "wikidataId": "Q1151281",
+    "name": "Hami Mandıralı",
+    "category": "football",
+    "birthplace": {
+      "city": "Arsin",
+      "country": "Türkiye",
+      "countryCode": "TR",
+      "lat": 40.95,
+      "lng": 39.9333
+    },
+    "birthYear": 1968,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Hami Mandıralı, Arsin (Türkiye) doğumlu. Türk futbolcu.",
+      "en": "Hami Mandıralı was born in Arsin, Türkiye. Turkish association football player (born 1968)."
+    },
+    "image": {
+      "portraitPath": "/portraits/hami-mandirali.jpg",
+      "remoteFallbackUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Hami_Mand%C4%B1ral%C4%B1.JPG",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hami_Mand%C4%B1ral%C4%B1.JPG",
+      "author": "Ultraslansi",
+      "license": "CC BY-SA 3.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "TR"
+    ],
+    "added": true,
+    "tags": [
+      "tr",
+      "superlig"
+    ]
+  },
+  {
+    "id": "keanu-reeves",
+    "wikidataId": "Q43416",
+    "name": "Keanu Reeves",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "Beirut",
+      "country": "Lebanon",
+      "countryCode": "LB",
+      "lat": 33.8938,
+      "lng": 35.5018
+    },
+    "birthYear": 1964,
+    "difficultyTier": 1,
+    "surprise": true,
+    "funFact": {
+      "tr": "Matrix yıldızı Kanada veya ABD'de değil, Lübnan'ın başkenti Beyrut'ta doğdu.",
+      "en": "Keanu Reeves was born in Beirut, Lebanon, before later moving to Toronto, Canada."
+    },
+    "image": {
+      "portraitPath": "/portraits/keanu-reeves.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Keanu_Reeves_%E2%80%93_Dogstar_%E2%80%93_Tons_of_Rock_2026-3.jpg/500px-Keanu_Reeves_%E2%80%93_Dogstar_%E2%80%93_Tons_of_Rock_2026-3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Keanu_Reeves_%E2%80%93_Dogstar_%E2%80%93_Tons_of_Rock_2026-3.jpg",
+      "author": "Birgit Fostervold",
+      "license": "CC BY-SA 4.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "CA"
+    ]
+  },
+  {
+    "id": "natalie-portman",
+    "wikidataId": "Q37876",
+    "name": "Natalie Portman",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "Jerusalem",
+      "country": "Israel",
+      "countryCode": "IL",
+      "lat": 31.7683,
+      "lng": 35.2137
+    },
+    "birthYear": 1981,
+    "difficultyTier": 1,
+    "surprise": true,
+    "funFact": {
+      "tr": "Gerçek adı Neta-Lee Hershlag olan Oscar ödüllü oyuncu Kudüs'te doğdu.",
+      "en": "Born Neta-Lee Hershlag in Jerusalem before her family relocated to the United States."
+    },
+    "image": {
+      "portraitPath": "/portraits/natalie-portman.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/NataliePortman.jpg/500px-NataliePortman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:NataliePortman.jpg",
+      "author": "Colleen Sturtevant",
+      "license": "CC BY 4.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "US",
+      "IL"
+    ]
+  },
+  {
+    "id": "charlize-theron",
+    "wikidataId": "Q80046",
+    "name": "Charlize Theron",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "Benoni",
+      "country": "South Africa",
+      "countryCode": "ZA",
+      "lat": -26.1885,
+      "lng": 28.3208
+    },
+    "birthYear": 1975,
+    "difficultyTier": 1,
+    "surprise": true,
+    "funFact": {
+      "tr": "Güney Afrika'nın Johannesburg yakınlarındaki Benoni kentinde bir çiftlikte büyüdü.",
+      "en": "Born in Benoni, near Johannesburg, South Africa, growing up speaking Afrikaans."
+    },
+    "image": {
+      "portraitPath": "/portraits/charlize-theron.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/CharlizeTheron-byPhilipRomano2.jpg/500px-CharlizeTheron-byPhilipRomano2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:CharlizeTheron-byPhilipRomano2.jpg",
+      "author": "PhilipRomano",
+      "license": "CC BY-SA 4.0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "US",
+      "ZA"
+    ]
+  },
+  {
+    "id": "margot-robbie",
+    "wikidataId": "Q1924847",
+    "name": "Margot Robbie",
+    "category": "hollywood",
+    "birthplace": {
+      "city": "Dalby (Queensland)",
+      "country": "Australia",
+      "countryCode": "AU",
+      "lat": -27.1833,
+      "lng": 151.2667
+    },
+    "birthYear": 1990,
+    "difficultyTier": 1,
+    "surprise": false,
+    "funFact": {
+      "tr": "Avustralya'nın Queensland eyaletindeki Dalby kasabasında doğdu.",
+      "en": "Born in Dalby, Queensland, Australia, before moving to the Gold Coast."
+    },
+    "image": {
+      "portraitPath": "/portraits/margot-robbie.jpg",
+      "remoteFallbackUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Margot_Robbie_at_the_Paris_premiere_of_%22Wuthering_Heights%22.jpg/500px-Margot_Robbie_at_the_Paris_premiere_of_%22Wuthering_Heights%22.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:Margot_Robbie_at_the_Paris_premiere_of_%22Wuthering_Heights%22.jpg",
+      "author": "Ondine Goat",
+      "license": "CC0",
+      "croppedHeadshot": true
+    },
+    "verified": true,
+    "nations": [
+      "AU"
+    ]
+  }
+]

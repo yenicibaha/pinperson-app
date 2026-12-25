@@ -1,0 +1,36 @@
+{
+  "name": "faceguessr-server",
+  "version": "1.0.0",
+  "description": "FaceGuessr backend — Express REST API, Socket.io v4 1v1 Duel engine, PostgreSQL/Local store, and Wikidata/Wikimedia Commons pipeline",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "seed:wikidata": "tsx scripts/fetch-wikidata.ts",
+    "test": "node --import tsx --test --test-force-exit --test-reporter=spec tests/*.test.ts"
+  },
+  "dependencies": {
+    "compression": "^1.8.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.1.0",
+    "pg": "^8.14.1",
+    "socket.io": "^4.8.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.4",
+    "@types/compression": "^1.7.5",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.1",
+    "@types/node": "^22.13.10",
+    "@types/pg": "^8.11.11",
+    "socket.io-client": "^4.8.1",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}

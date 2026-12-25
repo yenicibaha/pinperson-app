@@ -1,0 +1,108 @@
+{
+  "source": "FLEURS (Conneau et al., 2022), Google",
+  "url": "https://huggingface.co/datasets/google/fleurs",
+  "license": "CC BY 4.0",
+  "changes": "Shortened to 8.5 seconds, level adjusted, compressed to MP3.",
+  "clips": [
+    {
+      "id": "ar-01",
+      "lang": "ar",
+      "source": "9473263817885063177.wav"
+    },
+    {
+      "id": "az-01",
+      "lang": "az",
+      "source": "10495602401376204041.wav"
+    },
+    {
+      "id": "de-01",
+      "lang": "de",
+      "source": "5149639213376445783.wav"
+    },
+    {
+      "id": "el-01",
+      "lang": "el",
+      "source": "11952486910910712619.wav"
+    },
+    {
+      "id": "es-01",
+      "lang": "es",
+      "source": "10922832216158917272.wav"
+    },
+    {
+      "id": "fr-01",
+      "lang": "fr",
+      "source": "12736265345443968280.wav"
+    },
+    {
+      "id": "hi-01",
+      "lang": "hi",
+      "source": "7160857455644897844.wav"
+    },
+    {
+      "id": "id-01",
+      "lang": "id",
+      "source": "8845002768424838526.wav"
+    },
+    {
+      "id": "it-01",
+      "lang": "it",
+      "source": "10020283897811844164.wav"
+    },
+    {
+      "id": "ja-01",
+      "lang": "ja",
+      "source": "3426488501371889532.wav"
+    },
+    {
+      "id": "ko-01",
+      "lang": "ko",
+      "source": "6804957008394895378.wav"
+    },
+    {
+      "id": "nl-01",
+      "lang": "nl",
+      "source": "17125758458802996259.wav"
+    },
+    {
+      "id": "pl-01",
+      "lang": "pl",
+      "source": "557870306434500217.wav"
+    },
+    {
+      "id": "pt-01",
+      "lang": "pt",
+      "source": "9776935321561977831.wav"
+    },
+    {
+      "id": "ro-01",
+      "lang": "ro",
+      "source": "13522644603880803528.wav"
+    },
+    {
+      "id": "ru-01",
+      "lang": "ru",
+      "source": "7711642424955050982.wav"
+    },
+    {
+      "id": "sv-01",
+      "lang": "sv",
+      "source": "9480998081817389768.wav"
+    },
+    {
+      "id": "sw-01",
+      "lang": "sw",
+      "source": "13802133690352969596.wav"
+    },
+    {
+      "id": "tr-01",
+      "lang": "tr",
+      "source": "8106598958177798581.wav"
+    },
+    {
+      "id": "zh-01",
+      "lang": "zh",
+      "source": "1456445590578782145.wav"
+    }
+  ]
+}

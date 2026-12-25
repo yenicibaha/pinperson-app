@@ -1,0 +1,71 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: faceguessr-postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-faceguessr}
+      POSTGRES_USER: ${POSTGRES_USER:-faceguessr}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?set POSTGRES_PASSWORD in .env}
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-faceguessr} -d ${POSTGRES_DB:-faceguessr}"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  api:
+    build: .
+    container_name: faceguessr-api
+    restart: unless-stopped
+    depends_on:
+      postgres:
+        condition: service_healthy
+    environment:
+      PORT: 3001
+      HOST: 0.0.0.0
+      NODE_ENV: production
+      DATABASE_URL: postgres://${POSTGRES_USER:-faceguessr}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB:-faceguessr}
+      CORS_ORIGIN: ${CORS_ORIGIN:-*}
+      # Signs player identities. Changing it makes everyone lose their ELO.
+      PLAYER_ID_SECRET: ${PLAYER_ID_SECRET:?set PLAYER_ID_SECRET in .env, see .env.example}
+      GHOST_WAIT_MS: ${GHOST_WAIT_MS:-5000}
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+    volumes:
+      - ./data/portraits:/app/data/portraits
+      - ./data/celebrities.json:/app/data/celebrities.json:ro
+    expose:
+      - "3001"
+    healthcheck:
+      # 127.0.0.1, not localhost: that resolves to ::1 first and the API listens on IPv4.
+      test: ["CMD-SHELL", "wget -qO- http://127.0.0.1:3001/health || exit 1"]
+      interval: 15s
+      timeout: 5s
+      retries: 5
+      start_period: 20s
+
+  caddy:
+    image: caddy:2-alpine
+    container_name: faceguessr-caddy
+    restart: unless-stopped
+    depends_on:
+      - api
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      DOMAIN: ${DOMAIN:-localhost}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+
+volumes:
+  pg_data:
+  caddy_data:
+  caddy_config:

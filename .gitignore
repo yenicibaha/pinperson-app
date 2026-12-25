@@ -1,0 +1,48 @@
+# OS & editors
+.DS_Store
+._*
+.vscode/
+.idea/
+
+# Secrets & env files (NEVER commit)
+.env
+.env.*
+!.env.example
+*.p8
+*.pem
+*.key
+*.keystore
+*.jks
+mobile/ios/Flutter/Secrets.xcconfig
+
+# Node / Web / Server
+node_modules/
+dist/
+server/dist/
+web/dist/
+server/data/runtime.json
+*.log
+
+# Flutter / Dart / Mobile builds
+mobile/.dart_tool/
+mobile/.flutter-plugins
+mobile/.flutter-plugins-dependencies
+mobile/.packages
+mobile/build/
+mobile/ios/Pods/
+mobile/ios/.symlinks/
+mobile/ios/Flutter/ephemeral/
+mobile/ios/Flutter/Generated.xcconfig
+mobile/ios/Flutter/flutter_export_environment.sh
+mobile/android/.gradle/
+mobile/android/local.properties
+mobile/android/app/debug/
+mobile/android/app/profile/
+mobile/android/app/release/
+
+# Temp / scratch
+/tmp/
+*.tar.gz
+
+# Map file, see README
+web/map-data/
