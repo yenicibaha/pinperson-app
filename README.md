@@ -1,6 +1,12 @@
 # Pin Person
 
-A map guessing party game: where was this person born, which language is this, and which country does that sound come from? Play it at **[pinperson.com](https://pinperson.com)**.
+<p align="center"><a href="https://pinperson.com"><img src="docs/home.jpg" alt="Pin Person home page with its New Year theme"></a></p>
+
+<p align="center"><b>One face, one map. Where were they born?</b></p>
+
+<p align="center"><a href="https://pinperson.com">Play</a> · <a href="#game-modes">Game modes</a> · <a href="#built-with">Built with</a> · <a href="#keeping-the-game-fair">Fair play</a> · <a href="#run-it">Run it</a></p>
+
+A map guessing party game: where was this person born, which language is this, and which country does that sound come from?
 
 This is the code of the web app, the mobile app and the server. The live game uses about 1,350 people. This repository has a sample of 60, plus shorter lists of recordings, melodies and videos, so it does not give the answers away.
 
